@@ -1,0 +1,19 @@
+.venv/
+.env
+.env.local
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+data/processed/
+# Веса моделей
+*.gguf
+*.ggml
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+models/
+weights/
+# Не игнорируйте .ipynb: для сдачи нужны сохранённые outputs.
